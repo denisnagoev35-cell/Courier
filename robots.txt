@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://24delaidelo.ru/sitemap.xml
